@@ -1,4 +1,4 @@
-# Hi there, I'm Sarfaraz! 👋
+# Hi there, I'm Sarfaraz I 👋
 
 ### 🎓 B.Tech Artificial Intelligence & Data Science Student | Aspiring AI/ML Developer
 
